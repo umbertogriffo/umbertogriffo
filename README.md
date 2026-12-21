@@ -7,7 +7,7 @@
 
 - :telescope: I worked at [Bose](https://www.bose.com/en_us/index.html), where I enhanced the Bose Data Platform in leading and supporting Analytics & AI/ML workloads and applying MLOps best practices to help Data Scientists taking their models to production.
 
-- :bus: I have been working for a while at [tb.lx by Daimler Trucks & Buses](https://tblx.io/), where I implemented scalable Data Pipelines in batch and streaming to feed event-driven applications and developed Machine Learning models for Predictive Maintenance solutions.
+- :bus: I have been working for a while at tb.lx by Daimler Trucks & Buses, where I implemented scalable Data Pipelines in batch and streaming to feed event-driven applications and developed Machine Learning models for Predictive Maintenance solutions.
 
 - 👨‍💻 All of my open-source projects are available here on GitHub
 
